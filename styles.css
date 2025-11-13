@@ -6,14 +6,20 @@
 }
 
 :root {
-    --primary-color: #232f3e;
-    --secondary-color: #ff9900;
-    --text-color: #333;
-    --text-light: #666;
+    --primary-color: #232F3E;
+    --secondary-color: #146EB4;
+    --accent-color: #FF9900;
+    --aws-orange: #FF9900;
+    --aws-dark: #232F3E;
+    --aws-blue: #146EB4;
+    --aws-gray: #545B64;
+    --aws-light-gray: #F9F9F9;
+    --text-color: #232F3E;
+    --text-light: #545B64;
     --bg-color: #ffffff;
-    --bg-light: #f9f9f9;
-    --border-color: #e0e0e0;
-    --hover-color: #146eb4;
+    --bg-light: #F9F9F9;
+    --border-color: #D5DBDB;
+    --hover-color: #FF9900;
     --max-width: 1200px;
 }
 
@@ -66,8 +72,8 @@ body {
 
 .nav-menu a:hover,
 .nav-menu a.active {
-    color: var(--secondary-color);
-    border-bottom: 2px solid var(--secondary-color);
+    color: var(--aws-orange);
+    border-bottom: 2px solid var(--aws-orange);
 }
 
 /* Main Content */
@@ -81,29 +87,136 @@ body {
 /* Hero Section */
 .hero {
     text-align: center;
-    padding: 4rem 0;
-    background: linear-gradient(135deg, var(--primary-color) 0%, #1a2532 100%);
-    color: white;
+    padding: 0;
+    background: transparent;
     border-radius: 8px;
     margin-bottom: 3rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 
-.hero h1 {
-    font-size: 2.5rem;
-    margin-bottom: 1rem;
-    font-weight: 700;
+.header-image-container {
+    position: relative;
+    width: 100%;
+    max-width: 100%;
+    border-radius: 8px;
+    overflow: hidden;
+    background: var(--bg-color);
 }
 
-.subtitle {
-    font-size: 1.3rem;
-    margin-bottom: 1rem;
-    color: rgba(255, 255, 255, 0.9);
+.header-image {
+    width: 100%;
+    height: auto;
+    display: block;
+    opacity: 0.35;
+    border-radius: 8px;
 }
 
-.event-date {
-    font-size: 1.1rem;
-    color: var(--secondary-color);
+.header-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 2rem;
+    background: rgba(249, 249, 249, 0.4);
+    text-align: center;
+}
+
+.header-main-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.header-series {
+    font-size: 1.2rem;
     font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: var(--aws-dark);
+    text-shadow: none;
+    margin: 0;
+}
+
+.header-title {
+    font-size: 3rem;
+    font-weight: 700;
+    line-height: 1.2;
+    color: var(--aws-dark);
+    text-shadow: none;
+    max-width: 1000px;
+    margin: 2.0rem 0 2rem 0;
+}
+
+.header-logos {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 3rem;
+    margin: 1.5rem 0;
+    flex-wrap: wrap;
+    width: 100%;
+}
+
+.header-logo-link {
+    display: inline-block;
+    text-decoration: none;
+    transition: opacity 0.3s ease;
+}
+
+.header-logo-link:hover {
+    opacity: 0.8;
+}
+
+.header-logo-link:first-child {
+    background: white;
+    padding: 0.5rem 1rem;
+    border-radius: 4px;
+}
+
+.header-logo-link:last-child {
+    background: #FF6B35;
+    padding: 0.5rem 1rem;
+    border-radius: 4px;
+}
+
+.header-logo {
+    height: 50px;
+    width: auto;
+    display: block;
+}
+
+.header-subtitle {
+    font-size: 1.6rem;
+    font-weight: 400;
+    line-height: 1.3;
+    color: var(--aws-dark);
+    text-shadow: none;
+    max-width: 1000px;
+    margin: 0.5rem 0 0 0;
+}
+
+.header-location {
+    font-size: 1.2rem;
+    font-weight: 500;
+    color: var(--aws-dark);
+    text-shadow: none;
+    margin: 0.5rem 0 0 0;
+}
+
+.header-dates {
+    font-size: 1.2rem;
+    font-weight: 500;
+    color: var(--aws-dark);
+    text-shadow: none;
+    margin: 0.5rem 0 0 0;
 }
 
 /* Page Header */
@@ -124,6 +237,54 @@ body {
     color: var(--text-light);
 }
 
+/* AAAI Logo Section */
+.aaai-logo-section {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1.5rem;
+    padding: 2rem 1rem;
+    margin: 2rem auto;
+    max-width: 1200px;
+}
+
+.aaai-logo-link {
+    display: inline-block;
+    text-decoration: none;
+}
+
+.aaai-logo {
+    height: 60px;
+    width: auto;
+    display: block;
+}
+
+.aaai-symposium-link {
+    display: inline-block;
+    text-decoration: none;
+    color: var(--aws-dark);
+    font-size: 1.5rem;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+.aaai-symposium-link:hover {
+    color: var(--aws-orange);
+}
+
+.duniv-link {
+    display: inline-block;
+    text-decoration: none;
+    color: var(--aws-dark);
+    font-size: 1.5rem;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+.duniv-link:hover {
+    color: var(--aws-orange);
+}
+
 /* Content Sections */
 .content-section {
     margin-bottom: 3rem;
@@ -139,6 +300,22 @@ body {
     margin-bottom: 1rem;
     font-size: 1.1rem;
     line-height: 1.8;
+}
+
+/* Highlight Box */
+.highlight-box {
+    background: #E8ECEF;
+    padding: 1.5rem 2rem;
+    margin: 2rem 0;
+}
+
+.highlight-box p {
+    color: var(--aws-dark);
+    font-size: 1.1rem;
+    font-weight: 700;
+    line-height: 1.6;
+    margin: 0;
+    text-align: center;
 }
 
 /* Quick Links */
@@ -170,12 +347,18 @@ body {
 
 .link-card:hover {
     transform: translateY(-5px);
-    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    box-shadow: 0 6px 20px rgba(255, 153, 0, 0.2);
+    border-color: var(--aws-orange);
 }
 
 .link-card h3 {
     color: var(--primary-color);
     margin-bottom: 0.5rem;
+    transition: color 0.3s ease;
+}
+
+.link-card:hover h3 {
+    color: var(--aws-orange);
 }
 
 .link-card p {
@@ -184,44 +367,89 @@ body {
 }
 
 /* Topics Section */
-.topics-section {
-    display: grid;
-    gap: 2rem;
-    margin-top: 2rem;
-}
-
-.topic-card {
-    background: var(--bg-light);
-    padding: 2rem;
+.topics-wrapper {
+    border: none;
     border-radius: 8px;
-    border-left: 4px solid var(--secondary-color);
+    padding: 2rem;
+    background: var(--bg-light);
+    margin: 2rem auto;
+    max-width: 90%;
+    scroll-margin-top: 80px;
 }
 
-.topic-card h2 {
-    color: var(--primary-color);
-    margin-bottom: 1rem;
+.topics-wrapper .content-section {
+    margin-bottom: 1.5rem;
+}
+
+.topics-section {
+    display: flex;
+    flex-direction: column;
+    gap: 0.2rem;
+    margin-top: 0;
+}
+
+.topic-category {
+    margin-bottom: -0.5rem;
+    background: transparent;
+    border-radius: 8px;
+    padding: 1.5rem;
+}
+
+.topic-category-title {
+    color: var(--aws-dark);
+    font-size: 1.3rem;
+    margin-bottom: 0.75rem;
+    text-align: center;
+}
+
+.topic-blocks {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 0.75rem;
+    width: 85%;
+    margin: 0 auto;
+}
+
+.topic-block {
+    background: #E8ECEF;
+    padding: 0.75rem;
+    border-radius: 0;
+    border: none;
+    cursor: default;
+    transition: background-color 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    max-width: 100%;
+}
+
+.topic-block:hover {
+    background-color: var(--bg-color);
+    border-left: 3px solid var(--aws-orange);
+}
+
+.topic-icon {
     font-size: 1.5rem;
+    margin-bottom: 0.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--aws-dark);
 }
 
-.topic-card ul {
-    list-style: none;
-    padding-left: 0;
+.topic-icon i {
+    font-size: inherit;
 }
 
-.topic-card li {
-    padding: 0.75rem 0;
-    padding-left: 1.5rem;
-    position: relative;
-    line-height: 1.7;
+.topic-block p {
+    color: var(--text-color);
+    font-size: 0.8rem;
+    line-height: 1.4;
+    margin: 0;
 }
 
-.topic-card li:before {
-    content: "→";
-    position: absolute;
-    left: 0;
-    color: var(--secondary-color);
-    font-weight: bold;
-}
+/* All topic blocks use same colors - colors defined above */
 
 /* Format Section */
 .format-section {
@@ -248,6 +476,11 @@ body {
 .format-icon {
     font-size: 3rem;
     margin-bottom: 1rem;
+    color: var(--aws-dark);
+}
+
+.format-icon i {
+    font-size: inherit;
 }
 
 .format-card h2 {
@@ -272,7 +505,7 @@ body {
     content: "•";
     position: absolute;
     left: 0;
-    color: var(--secondary-color);
+    color: var(--aws-blue);
     font-size: 1.5rem;
     line-height: 1;
 }
@@ -317,14 +550,14 @@ body {
     width: 12px;
     height: 12px;
     border-radius: 50%;
-    background: var(--secondary-color);
+    background: var(--aws-blue);
     border: 3px solid var(--bg-color);
-    box-shadow: 0 0 0 2px var(--secondary-color);
+    box-shadow: 0 0 0 2px var(--aws-blue);
 }
 
 .timeline-item.highlight::before {
-    background: var(--primary-color);
-    box-shadow: 0 0 0 2px var(--primary-color);
+    background: var(--aws-orange);
+    box-shadow: 0 0 0 2px var(--aws-orange);
     width: 16px;
     height: 16px;
     left: -1.7rem;
@@ -363,16 +596,28 @@ body {
     content: "✓";
     position: absolute;
     left: 0;
-    color: var(--secondary-color);
+    color: var(--aws-blue);
     font-weight: bold;
 }
 
 /* Committee Section */
-.committee-section {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-    gap: 2rem;
+.committee-wrapper {
     margin-top: 2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    align-items: center;
+}
+
+.committee-row {
+    display: flex;
+    gap: 2rem;
+    justify-content: center;
+    background: white;
+    padding: 2rem;
+    border-radius: 8px;
+    width: 100%;
+    max-width: 900px;
 }
 
 .committee-card {
@@ -382,6 +627,11 @@ body {
     text-align: center;
     border: 1px solid var(--border-color);
     transition: transform 0.3s ease, box-shadow 0.3s ease;
+    text-decoration: none;
+    color: inherit;
+    display: block;
+    width: 100%;
+    max-width: 280px;
 }
 
 .committee-card:hover {
@@ -390,14 +640,22 @@ body {
 }
 
 .committee-avatar {
-    width: 80px;
-    height: 80px;
+    width: 150px;
+    height: 150px;
     border-radius: 50%;
-    background: var(--primary-color);
+    background: var(--aws-dark);
     display: flex;
     align-items: center;
     justify-content: center;
     margin: 0 auto 1rem;
+    overflow: hidden;
+}
+
+.committee-avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
 }
 
 .avatar-initial {
@@ -412,9 +670,24 @@ body {
     font-size: 1.3rem;
 }
 
+.committee-title {
+    color: var(--text-light);
+    font-size: 0.85rem;
+    margin-top: 0.5rem;
+    font-style: italic;
+    line-height: 1.4;
+}
+
 .committee-affiliation {
     color: var(--text-light);
     font-size: 0.95rem;
+    margin-top: 0.25rem;
+}
+
+.committee-location {
+    color: var(--text-light);
+    font-size: 0.85rem;
+    margin-top: 0.25rem;
 }
 
 /* Footer */
@@ -451,8 +724,56 @@ body {
         padding: 1rem;
     }
 
+    .header-overlay {
+        padding: 1.5rem 1rem;
+    }
+
+    .header-series {
+        font-size: 1rem;
+    }
+
+    .header-title {
+        font-size: 2rem;
+    }
+
+    .header-logos {
+        gap: 1rem;
+        margin: 1rem 0;
+    }
+
+    .header-logo {
+        height: 40px;
+    }
+
+    .header-subtitle {
+        font-size: 1.2rem;
+    }
+
+    .header-location,
+    .header-dates {
+        font-size: 1rem;
+    }
+
+    .aaai-logo-section {
+        flex-direction: column;
+        gap: 1rem;
+        padding: 1.5rem 1rem;
+    }
+
+    .aaai-logo {
+        height: 50px;
+    }
+
+    .aaai-symposium-link,
+    .duniv-link {
+        font-size: 1.2rem;
+    }
+
     .link-grid,
-    .format-section,
+    .format-section {
+        grid-template-columns: 1fr;
+    }
+
     .committee-section {
         grid-template-columns: 1fr;
     }
